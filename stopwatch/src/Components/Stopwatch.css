@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #f8e7d2, #f3d2a2);
+    min-height: 100vh;
+}
+
+.app{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.main-heading{
+    font-size: 3rem;
+    color: #7f5539;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.stopwatch-container{
+    width: 100%;
+    max-width: 550px;
+    background-color: #fff8f0;
+    padding: 40px;
+    border-radius: 28px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    border: 2px solid #f1c38e;
+}
+
+.timer{
+    text-align: center;
+}
+
+.timer-heading{
+    font-size: 2.3rem;
+    color: #9c6644;
+    margin-bottom: 25px;
+}
+
+.timer-time-display{
+    background-color: #ffe8cc;
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: inset 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.timer-time-display span{
+    font-size: 4rem;
+    font-weight: bold;
+    color: #bc6c25;
+}
+
+.controls{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.controls button{
+    border: none;
+    padding: 16px;
+    border-radius: 14px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.controls button:hover:not(:disabled){
+    transform: translateY(-2px);
+}
+
+.controls button:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.controls__start{
+    background-color: #bc6c25;
+}
+
+.controls__stop{
+    background-color: #d9480f;
+}
+
+.controls__reset{
+    background-color: #9c6644;
+}
+
+.laps{
+    background-color: #e76f51;
+}
+
+.laps_time{
+    background-color: #fff1e6;
+    padding: 20px;
+    border-radius: 18px;
+}
+
+.laps_time p{
+    text-align: center;
+    color: #7f5539;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.laps-list{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.lap-item{
+    background-color: white;
+    padding: 14px 18px;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #7f5539;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+@media(max-width: 600px){
+
+    .main-heading{
+        font-size: 2.2rem;
+        text-align: center;
+    }
+
+    .stopwatch-container{
+        padding: 25px;
+    }
+
+    .timer-time-display span{
+        font-size: 2.6rem;
+    }
+
+    .controls{
+        grid-template-columns: 1fr;
+    }
+}
